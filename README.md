@@ -18,6 +18,8 @@ These silent clips show single-player gameplay with simulated OpenXR headset and
 
 ## Installation
 
+**[Download the latest GTA6VR ZIP from Releases](https://github.com/PureDark/PD-GTA6VR/releases/latest)**
+
 You can use any GTA VI launcher. I recommend [VODKA](https://github.com/skuza-oss/vodka) for higher frame rates or [LARP More Better (LMB)](https://github.com/larp-more-better/larp-more-better) for a sharper image. With either launcher, aim for a **base frame rate of at least 30 FPS** before frame generation.
 
 The menu paths below are for VODKA.

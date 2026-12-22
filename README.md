@@ -2,7 +2,7 @@
 
 GTA6VR brings *Grand Theft Auto VI* single-player to OpenXR headsets. Its default rendering mode, **Enhanced AFW (Alternate Frame Warping)**, can deliver **nearly flawless stereoscopic 3D**.
 
-Draw a pistol from your hip, steady a rifle with both hands, or grab the wheel and steer. You can also play with a gamepad and aim with your headset.
+Draw a pistol from either hip, reach over your shoulder for a rifle, or grab the wheel and steer. You can also play with a gamepad and aim with your headset.
 
 **GTA6VR will be open source soon.** The mod is still in development. The current Windows setup targets the Xbox 1.0.2.1 game build. This repository contains the feature overview, menu screenshots and test footage.
 
@@ -34,22 +34,31 @@ The menu paths below are for VODKA.
 
 | Feature | What you can do |
 | --- | --- |
-| Movement | Look around in first or third person with six degrees of freedom. In first person, walk within your play space, crouch and lean out of cover. |
-| Hands and climbing | Tracked controllers drive your character’s arms and fingers in first person. Pick up and throw objects, grab an NPC with either hand, or pull yourself up a wall hand over hand. |
+| Movement | Look around in first or third person with six degrees of freedom. In first person, walk within your play space, crouch and lean out of cover. When looking down at your holsters, you can turn your head up to 45° to either side before your body follows. |
+| Hands and climbing | Tracked controllers drive your character’s arms and fingers in first person. Pick up and throw objects, grab an NPC with either hand, or climb hand over hand. Brief tracking interruptions no longer break your grip on a wall. |
 | Melee | Punch, slap, shove or sweep with your forearm. Flick the right stick forward to kick, or flick twice for a jump kick. Adjust punch reach, grip strength and throw assistance separately from impact strength. |
-| Weapons | Draw with your right hand from your right hip or either shoulder. Use the native weapon wheel to change your loadout. Support a long gun with your off hand. |
+| Weapons | [Draw from either hip or shoulder](#drawing-and-holstering-weapons) with your right hand. Change your loadout with the weapon wheel and steady a long gun with your left hand. |
 | Driving | Grip the steering wheel or use the left stick. Adjust seat height, smooth out bumps or switch to third person automatically while driving. |
 | HUD and menus | Set the size and distance of the floating HUD. Put health, stamina and focus on the back of either hand. Point and click through the English or Simplified Chinese menus. |
 | Trainer | Use the built-in GHST Trainer to spawn vehicles, browse weapons, teleport to a waypoint or change the weather and time of day. |
 
 First-person hand interactions use two tracked controllers and **VRIK**. You can adjust haptic feedback for contact, grabs and steering. With **Head aiming** enabled, first person falls back to headset aim when VRIK is off or a controller disconnects. In third person, hold the aim button to aim with your head.
 
+### Drawing and holstering weapons
+
+In first person on foot, reach into one of the four zones with your **right hand**. A short vibration tells you a weapon is available. Press **Grip** to draw.
+
+[![Rear and side views of the four draw zones. Each zone is 28 cm across. Shoulder zones are at eye level, 17 cm back and 18 cm to either side. Hip zones follow the handguns.](media/weapon-draw-zones.svg)](media/weapon-draw-zones.svg)
+
+- **Handguns** sit in the two blue zones at your waist. Reach to your **right hip** for the first handgun or across to your **left hip** for the second. To holster it, return to the same hip and press **Grip** again.
+- **Long guns** use the two orange zones just behind your head at eye level. Reach over your **left shoulder** for the weapon wheel’s left slot or your **right shoulder** for the bottom slot. Bring the gun back to the same shoulder to stow it automatically.
+
 ## Graphics and performance
 
 - **Enhanced AFW** is under **VR → Rendering**. Select **Alternate Frame Warping** and set **AFW method** to **Enhanced Combined Warping**. Standard AFW modes, Alternate Eye Rendering and DIBR are also available.
 - **Headset output** lets you adjust per-eye resolution and enable late reprojection to account for head turns.
 - **Upscaling** options include DLSS, FSR 3.1, FSR 4 and XeSS. Foveated upscaling can keep the high-detail region fixed or follow your gaze. DLSS NR has separate foveation controls.
-- **VR frame generation** offers FSR, DLSS, XeSS, ANR and PureDark’s experimental **PD Frame Synthesis (PDFS)**. PDFS Hybrid mode interpolates between rendered frames and briefly extrapolates when a frame arrives late. You can also select interpolation or extrapolation alone.
+- **VR frame generation** offers FSR, DLSS, XeSS, ANR and PureDark’s experimental **PD Frame Synthesis (PDFS)**. In stereo VR, PDFS Hybrid mode interpolates between rendered frames and briefly extrapolates when a frame arrives late. You can also select interpolation or extrapolation alone. PDFS also supports 2× frame interpolation for flat-screen play, desktop stereo 3D and Mono VR.
 - **Desktop 3D** supports side-by-side, over-under and LeiaSR output.
 
 Graphics options depend on your GPU and installed runtimes. Gaze tracking requires a compatible headset and runtime.

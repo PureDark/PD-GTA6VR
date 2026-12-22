@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="940" viewBox="0 0 1440 940" role="img" aria-labelledby="title desc">
+  <title id="title">Weapon draw zones</title>
+  <desc id="desc">A rear view shows four draw zones. The left and right shoulders select the left and bottom long gun slots on the weapon wheel. The first handgun is at the right hip and the second is at the left. The side view shows the same right shoulder and hip. Each zone is 28 cm across. Use your right hand and press Grip.</desc>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M0 40V0H40" fill="none" stroke="#53677a" opacity=".23"/>
+    </pattern>
+    <radialGradient id="light" cx=".36" cy=".27" r=".78">
+      <stop stop-color="#617d92"/><stop offset=".58" stop-color="#30485b"/><stop offset="1" stop-color="#1a2a3a"/>
+    </radialGradient>
+    <linearGradient id="back" x2="0" y2="1">
+      <stop stop-color="#536e84"/><stop offset=".53" stop-color="#304658"/><stop offset="1" stop-color="#1b2b3a"/>
+    </linearGradient>
+    <linearGradient id="sleeve" x2="1" y2=".25">
+      <stop stop-color="#354d60"/><stop offset=".5" stop-color="#435d71"/><stop offset="1" stop-color="#203441"/>
+    </linearGradient>
+    <linearGradient id="jeans" x2="0" y2="1">
+      <stop stop-color="#2b4256"/><stop offset="1" stop-color="#182634"/>
+    </linearGradient>
+    <radialGradient id="amber" cx=".45" cy=".43" r=".59">
+      <stop stop-color="#ff972f" stop-opacity=".12"/><stop offset=".82" stop-color="#ff821b" stop-opacity=".22"/><stop offset="1" stop-color="#ffa83f" stop-opacity=".46"/>
+    </radialGradient>
+    <radialGradient id="blue" cx=".45" cy=".43" r=".59">
+      <stop stop-color="#61cbff" stop-opacity=".1"/><stop offset=".82" stop-color="#3dbbff" stop-opacity=".24"/><stop offset="1" stop-color="#8edcff" stop-opacity=".48"/>
+    </radialGradient>
+    <g id="meridians" fill="none" stroke-width="1.25" opacity=".62">
+      <ellipse rx="84" ry="21"/><ellipse rx="31" ry="84"/>
+    </g>
+    <g id="shoulder">
+      <circle r="84" stroke="#ff963e" stroke-width="2.5" fill="url(#amber)"/>
+      <use xlink:href="#meridians" stroke="#ffbb75"/>
+      <circle r="5.5" fill="#ff973e" stroke="#ffdaaa" stroke-width="2"/>
+    </g>
+    <g id="hip">
+      <circle r="84" stroke="#73d0ff" stroke-width="2.5" fill="url(#blue)"/>
+      <use xlink:href="#meridians" stroke="#97dfff"/>
+      <circle r="5.5" fill="#56c8ff" stroke="#daf5ff" stroke-width="2"/>
+    </g>
+    <g id="holster">
+      <path d="M-9-9L-10-51L-5-60H8L13-43L9-24L11-5Z" fill="#192938" stroke="#7a95a8" stroke-width="1.5"/>
+      <path d="M-6-51H8M-6-45H8M-6-39H8" stroke="#597687" stroke-width="2"/>
+      <path d="M-17-17H17L13 35L5 46H-11L-16 34Z" fill="#12212f" stroke="#7491a9" stroke-width="1.7"/>
+      <path d="M-13-12H12L9 32L3 39H-6L-11 31Z" stroke="#384e65" fill="none"/>
+      <path d="M-18-16H18V-4H-18Z" fill="#3b5369" stroke="#7290a2"/>
+    </g>
+    <style>
+      text{font-family:'Segoe UI',Arial,sans-serif;font-size:22px;fill:#dbe7f0}
+      .title{font-size:40px;font-weight:700;letter-spacing:-.8px}
+      .view{font-size:26px;font-weight:700}
+      .label{font-size:26px;font-weight:700}
+      .sub{fill:#b2c9db;font-size:22px}
+      .note{fill:#9eb8cd;font-size:21px}
+      .orange{fill:#ffb477}.cyan{fill:#8ddaff}
+      .dim{font-size:22px;font-weight:700;fill:#ffba7a;text-anchor:middle}
+      .center{text-anchor:middle}.end{text-anchor:end}
+      .seam{stroke:#718ba0;stroke-width:1.6;fill:none;opacity:.72}
+      .ruler{fill:none;stroke:#ffb370;stroke-width:1.6}
+      .guide{fill:none;stroke:#93d2e2;stroke-width:1.4;stroke-dasharray:6 5;opacity:.86}
+      .divider{stroke:#344758;stroke-width:1.5}
+    </style>
+  </defs>
+  <rect width="1440" height="940" fill="#101922"/>
+  <text x="48" y="66" class="title">Weapon draw zones</text>
+  <circle cx="782" cy="55" r="8" fill="#ff973e"/>
+  <text x="802" y="63">Long guns</text>
+  <circle cx="968" cy="55" r="8" fill="#6fcfff"/>
+  <text x="988" y="63">Handguns</text>
+  <path d="M1134 39V72" class="divider"/>
+  <text x="1390" y="63" class="end">28 cm diameter</text>
+  <path d="M48 101H1392M48 846H1392M872 132V813" class="divider"/>
+  <rect x="48" y="168" width="800" height="646" fill="url(#grid)"/>
+  <rect x="900" y="168" width="492" height="646" fill="url(#grid)"/>
+  <text x="48" y="148" class="view">Back view</text>
+  <text x="907" y="148" class="view">Right side</text>
+  <text x="1348" y="147" class="note end">Facing right</text>
+  <path d="M1360 140H1390M1381 131L1390 140L1381 149" stroke="#9eb8cd" stroke-width="2" fill="none"/>
+  <!-- Back view. At 6 px/cm the shoulder centers are 108 px from the midline. -->
+  <g transform="translate(444 268)">
+    <path d="M-103 368Q-118 412-120 463L-119 536H-17L-6 485Q0 472 6 485L17 536H119L120 463Q118 412 103 368Z" fill="url(#jeans)" stroke="#3e586c" stroke-width="1.5"/>
+    <path d="M-103 404Q0 448 103 404M-82 427L-23 440L-29 489L-56 496L-87 475ZM82 427L23 440L29 489L56 496L87 475ZM0 422V480" fill="none" stroke="#50697b" stroke-width="1.7" opacity=".6"/>
+    <g id="arm">
+      <path d="M-112 82C-135 85-149 101-154 147L-167 257C-172 291-184 307-181 338L-169 417L-143 414L-134 339L-113 269L-90 164Z" fill="url(#sleeve)" stroke="#49647a" stroke-width="1.5"/>
+      <path d="M-166 418L-167 442L-155 465Q-146 470-142 463L-136 436L-142 412Z" fill="#344c60" stroke="#49647a"/>
+      <path d="M-162 196Q-138 207-112 203M-169 278L-147 300M-169 405L-143 402" class="seam"/>
+    </g>
+    <use xlink:href="#arm" transform="scale(-1 1)"/>
+    <path d="M-30 31L-35 59C-76 80-131 73-141 113L-118 200Q-107 245-95 288L-105 365Q0 387 105 365L95 288Q107 245 118 200L141 113C131 73 76 80 35 59L30 31Z" fill="url(#back)" stroke="#526c80" stroke-width="1.5"/>
+    <path d="M-41 62Q0 84 41 62L56 76Q0 105-56 76ZM-115 87Q-89 126-105 181L-100 211M115 87Q89 126 105 181L100 211" class="seam"/>
+    <path d="M-93 115Q0 154 93 115M0 135V363M-106 220L-87 258M106 220L87 258M-98 321L-67 337M98 321L67 337M-94 352Q0 362 94 352" fill="none" stroke="#1d3344" stroke-width="2" opacity=".65"/>
+    <path d="M-107 363Q0 380 107 363L109 387Q0 404-109 387Z" fill="#142332" stroke="#516a7c" stroke-width="1.6"/>
+    <path d="M-70 365L-72 396M-60 366L-62 397M70 365L72 396M60 366L62 397M-6 368V399M6 368V399" stroke="#577085" stroke-width="3"/>
+    <use xlink:href="#holster" transform="translate(-117 401) rotate(6)"/>
+    <use xlink:href="#holster" transform="translate(117 401) scale(-1 1) rotate(6)"/>
+    <ellipse cx="-46" cy="9" rx="9" ry="16" fill="#40596c"/>
+    <ellipse cx="46" cy="9" rx="9" ry="16" fill="#40596c"/>
+    <path d="M-46-5C-51-84 51-84 46-5Q44 49 23 52H-23Q-44 49-46-5Z" fill="url(#light)" stroke="#698396" stroke-width="1.5"/>
+    <path d="M-53-12Q0-1 53-12V5Q0 16-53 5Z" fill="#111f2c" stroke="#688395" stroke-width="1.5"/>
+    <rect x="-27" y="-10" width="54" height="23" rx="7" fill="#2c4256" stroke="#819aaa" stroke-width="1.5"/>
+    <path d="M-192 0H192M0-91V495" class="guide"/>
+    <use xlink:href="#shoulder" x="-108"/><use xlink:href="#shoulder" x="108"/>
+    <path class="ruler" d="M-108 94V121M108 94V121M0 94V121M-108 109H108"/>
+    <text x="-54" y="141" class="dim">18 cm</text><text x="54" y="141" class="dim">18 cm</text>
+    <use xlink:href="#hip" x="-117" y="401"/><use xlink:href="#hip" x="117" y="401"/>
+  </g>
+  <g fill="none" stroke-width="2" stroke-linejoin="round">
+    <path stroke="#ff9e50" d="M53 256H225L238 268H252M636 268H650L663 256H835"/>
+    <path stroke="#77cdfe" d="M53 657H216L229 669H243M645 669H659L672 657H835"/>
+  </g>
+  <text x="52" y="237" class="label orange">Left shoulder</text>
+  <text x="52" y="288" class="sub">Left wheel slot</text>
+  <text x="836" y="237" class="label orange end">Right shoulder</text>
+  <text x="836" y="288" class="sub end">Bottom wheel slot</text>
+  <text x="52" y="638" class="label cyan">Left hip</text>
+  <text x="52" y="689" class="sub">Second handgun</text>
+  <text x="836" y="638" class="label cyan end">Right hip</text>
+  <text x="836" y="689" class="sub end">First handgun</text>
+  <!-- Profile of the same right-hand zones. The shoulder is 102 px behind the eye. -->
+  <g transform="translate(1174 268)">
+    <path d="M-135 363C-150 399-159 428-147 472L-136 536H-2L0 449L9 390L2 365Z" fill="url(#jeans)" stroke="#3e586c" stroke-width="1.5"/>
+    <path d="M-136 414L-143 471L-113 456L-109 410ZM-53 403L-45 536M-32 411L-6 439" class="seam"/>
+    <path d="M-77 32L-85 59C-129 76-148 96-148 166L-138 257Q-145 317-135 366Q-58 381 5 370L0 301Q9 270 10 226C36 187 22 134-17 95L-27 35Z" fill="url(#back)" stroke="#526c80" stroke-width="1.5"/>
+    <path d="M-100 69L-82 53L-19 65L-11 82L-46 87Z" fill="#223546" stroke="#638395"/>
+    <path d="M-143 202L-135 222L-133 265M-132 275L-115 312M-137 355L-82 348M-129 341L-105 329" fill="none" stroke="#1a3040" stroke-width="2"/>
+    <path d="M-137 363Q-64 375 6 363L7 387Q-69 399-141 387Z" fill="#142332" stroke="#516a7c" stroke-width="1.6"/>
+    <path d="M-125 363L-129 391M-115 364L-119 392M-16 364L-15 393M-7 362L-6 391" stroke="#577085" stroke-width="3"/>
+    <path d="M-104 131C-97 86-40 76-23 133L5 253Q43 295 57 358L68 397L42 408Q16 369-20 311L-45 284Q-89 220-104 131Z" fill="url(#light)" stroke="#526b7b" stroke-width="1.6"/>
+    <path d="M-45 284L-28 286M-79 219Q-50 222-6 208M39 400L65 390" class="seam"/>
+    <path d="M42 408L47 437L61 451Q71 466 79 457L78 430L68 397Z" fill="#344c60" stroke="#49647a"/>
+    <path d="M-78 47C-140-34-68-80-19-54Q9-40 2-5L14 15Q15 19 3 20L0 39Q-1 58-20 58L-60 46Z" fill="url(#light)" stroke="#688192" stroke-width="1.5"/>
+    <path d="M-108-12L-16-14L-16 1L-108 3Z" fill="#142534" stroke="#758a96" stroke-width="1.5"/>
+    <ellipse cx="-59" cy="12" rx="8" ry="14" fill="#506a7a" stroke="#7f95a6"/>
+    <path d="M-15-22L21-20Q34-18 33-3L30 11Q29 18 17 18L-15 14Q-25 11-22-10Z" fill="#182a39" stroke="#86a4b6" stroke-width="2"/>
+    <path d="M18-16Q30-14 28-3L26 10" stroke="#8ac4d2" fill="none" stroke-width="2.5"/>
+    <g transform="translate(-60 401) rotate(12)">
+      <path d="M-31-4L-55-39L-34-48L-19-29H21L24-35H29V51H5V4L-8-4Z" fill="#152536" stroke="#8da8bc" stroke-width="1.6"/>
+      <path d="M-49-36L-37-42L-19-16L-29-11ZM16-18V45M9-20V-10M3-20V-10M-3-20V-10" fill="none" stroke="#536e84" stroke-width="2"/>
+      <path d="M-22-9H35V35L25 61H-5L-12 43Z" fill="#142534" stroke="#7695aa" stroke-width="1.8"/>
+      <path d="M-15-3H28V35L19 54H1L-6 41Z" fill="none" stroke="#445c6e" stroke-width="1.4"/>
+      <path d="M-7-20H8V18L1 26L-7 18Z" fill="#375169" stroke="#829baf" stroke-width="1.4"/>
+    </g>
+    <path class="guide" d="M-228 0H201M0-91V147"/>
+    <use xlink:href="#shoulder" x="-102"/>
+    <circle r="5.5" fill="#a9edff"/>
+    <text x="62" y="-15" class="cyan">Eye level</text>
+    <path class="ruler" d="M-102 94V121M0 94V121M-102 109H0"/>
+    <text x="-51" y="141" class="dim">17 cm</text>
+    <use xlink:href="#hip" x="-60" y="401"/>
+    <path d="M-144 490V511M24 490V511M-144 499H24" stroke="#8ddaff" fill="none" stroke-width="1.6"/>
+    <text x="-60" y="525" class="center cyan" font-weight="700">28 cm</text>
+  </g>
+  <text x="48" y="903" font-weight="600" class="cyan">Reach into a zone with your right hand and press Grip to draw.</text>
+  <text x="1392" y="903" class="note end">Hip zones follow the holstered handguns.</text>
+</svg>

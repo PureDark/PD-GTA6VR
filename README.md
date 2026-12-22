@@ -18,13 +18,15 @@ These silent clips show single-player gameplay with simulated OpenXR headset and
 
 ## Installation
 
-You can use any GTA VI launcher. I recommend [VODKA](https://github.com/skuza-oss/vodka). The menu paths below are for VODKA.
+You can use any GTA VI launcher. I recommend [VODKA](https://github.com/skuza-oss/vodka) for higher frame rates or [LARP More Better (LMB)](https://github.com/larp-more-better/larp-more-better) for a sharper image. With either launcher, aim for a **base frame rate of at least 30 FPS** before frame generation.
+
+The menu paths below are for VODKA.
 
 1. Install the launcher and select your GTA VI game folder.
 2. Open **System → Runtimes** and download **NVIDIA DLSS**, **DLSS NR** (DLSS 5 Neural Rendering) and **AMD FidelityFX** (FFX).
 3. In **Settings → Graphics**, set **Upscaler** to **DLSS** and **Frame Generation** to **Off**. Leave the launcher’s frame generation off even if you plan to enable VR frame generation inside GTA6VR.
 4. With the game closed, open **Mods → Folders → Open folder**. Copy the contents of the GTA6VR package’s `mods` folder into that folder. Make sure `GTA6VR.asi` is enabled in the launcher.
-5. Start the game, press **End** to open the GTA6VR menu and enable **OpenXR** under **VR**. To open the menu with **X + Y** on your **left VR controller**, go to **Preferences → VR controller shortcuts → Open / close menu** and press **X + Y** together to set the shortcut.
+5. Start the game and press **End** to open the GTA6VR menu. Enable **OpenXR** under **VR**. In VR, press **X + Y** together on the **left controller** to open or close the menu. On **Valve Index**, press **A + B** together on the **left controller**.
 
 ## Playing in VR
 
@@ -52,7 +54,7 @@ Graphics options depend on your GPU and installed runtimes. Gaze tracking requir
 
 ## Inside the menu
 
-Press **End** or hold **both VR thumbsticks** down for one second to open the mod menu. Press **Ctrl + Alt + Home** to recenter. Under **VR → Bindings**, customize Touch, Touch Plus or Valve Index controls for walking, weapons, driving, the phone and more.
+Press **Ctrl + Alt + Home** to recenter. Under **VR → Bindings**, customize Touch, Touch Plus or Valve Index controls for walking, weapons, driving, the phone and more.
 
 These English screenshots come from the mod’s menu preview. The frame rates and device readings are sample values. Select an image to see it at full size.
 

@@ -4,7 +4,7 @@ GTA6VR brings *Grand Theft Auto VI* single-player to OpenXR headsets. Its defaul
 
 Draw a pistol from your hip, steady a rifle with both hands, or grab the wheel and steer. You can also play with a gamepad and aim with your headset.
 
-**In development** · The current Windows setup targets the Xbox 1.0.2.1 game build. This repository contains the feature overview, menu screenshots and test footage.
+**GTA6VR will be open source soon.** The mod is still in development. The current Windows setup targets the Xbox 1.0.2.1 game build. This repository contains the feature overview, menu screenshots and test footage.
 
 ## Melee in motion
 
@@ -24,7 +24,7 @@ You can use any GTA VI launcher. I recommend [VODKA](https://github.com/skuza-os
 2. Open **System → Runtimes** and download **NVIDIA DLSS**, **DLSS NR** (DLSS 5 Neural Rendering) and **AMD FidelityFX** (FFX).
 3. In **Settings → Graphics**, set **Upscaler** to **DLSS** and **Frame Generation** to **Off**. Leave the launcher’s frame generation off even if you plan to enable VR frame generation inside GTA6VR.
 4. With the game closed, open **Mods → Folders → Open folder**. Copy the contents of the GTA6VR package’s `mods` folder into that folder. Make sure `GTA6VR.asi` is enabled in the launcher.
-5. Start the game, press **End** to open the GTA6VR menu and enable **OpenXR** under **VR**.
+5. Start the game, press **End** to open the GTA6VR menu and enable **OpenXR** under **VR**. To open the menu with **X + Y** on your **left VR controller**, go to **Preferences → VR controller shortcuts → Open / close menu** and press **X + Y** together to set the shortcut.
 
 ## Playing in VR
 

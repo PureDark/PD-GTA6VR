@@ -73,3 +73,7 @@ These English screenshots come from the mod’s menu preview. The frame rates an
 | Foveated upscaling | PD Frame Synthesis |
 | --- | --- |
 | [![Upscaling quality and eye-tracked focus area](media/menu/upscaling.png)](media/menu/upscaling.png) | [![PDFS modes and controller prediction](media/menu/pdfs.png)](media/menu/pdfs.png) |
+
+## Credits
+
+[GHST Trainer](https://github.com/ghstace/ghst-trainer)

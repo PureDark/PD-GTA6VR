@@ -25,7 +25,8 @@ You can use any GTA VI launcher. I recommend [VODKA](https://github.com/skuza-os
 The menu paths below are for VODKA.
 
 1. Install the launcher and select your GTA VI game folder.
-2. Open **System → Runtimes** and download **NVIDIA DLSS**, **DLSS NR** (DLSS 5 Neural Rendering) and **AMD FidelityFX** (FFX).
+2. Open **System → Runtimes** and download **NVIDIA DLSS**, **DLSS NR** (DLSS 5 Neural Rendering) and **AMD FidelityFX** (FFX).<br>
+   **Do not download Streamline.** If you already downloaded it, temporarily rename the launcher’s own `streamline` folder to `streamline.disabled`. Leave `mods/GTA6VR/PDPerf/Streamline` unchanged.
 3. In **Settings → Graphics**, set **Upscaler** to **DLSS** and **Frame Generation** to **Off**. Leave the launcher’s frame generation off even if you plan to enable VR frame generation inside GTA6VR.
 4. Extract the `mods` folder from the ZIP directly into your launcher folder (e.g. `VODKA`).
 5. Start the game and press **End** to open the GTA6VR menu. Enable **OpenXR** under **VR**. In VR, press **X + Y** together on the **left controller** to open or close the menu. On **Valve Index**, press **A + B** together on the **left controller**.

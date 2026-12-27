@@ -20,18 +20,38 @@ These silent clips show single-player gameplay with simulated OpenXR headset and
 
 **[Download the latest GTA6VR ZIP from Releases](https://github.com/PureDark/PD-GTA6VR/releases/latest)**
 
-You can use any GTA VI launcher. I recommend [VODKA](https://git.gtahub.st/github/git.vodka.build--skuza--vodka) for higher frame rates or [LARP More Better (LMB)](https://github.com/larp-more-better/larp-more-better) for a sharper image. With either launcher, aim for a **base frame rate of at least 30 FPS** before frame generation.
+You can use any GTA VI launcher. My first choice is **[LARP More Better (LMB)](https://github.com/larp-more-better/larp-more-better)**, followed by **[Darner](https://git.gtahub.st/TrustNo1/Darner)**. They delivered nearly identical game frame rates in a simulated VR test. [VODKA](https://git.gtahub.st/github/git.vodka.build--skuza--vodka) also works, but its game frame rate was **about 16.5% lower than LMB’s** under the same conditions.
 
-I recommend setting your HMD’s refresh rate to **72 Hz**.
+<details>
+<summary>Compare launcher performance in GTA6VR v0.1.47</summary>
 
-The menu paths below are for VODKA.
+| Launcher | Game FPS | XR submissions/s | Game CPU usage |
+| --- | ---: | ---: | ---: |
+| LMB 0.9.1 | **41.59** | 71.98 | 39.9% |
+| Darner | 41.30 | 71.97 | 38.8% |
+| VODKA | 34.73 | 71.76 | 59.6% |
 
-1. Install the launcher and select your GTA VI game folder.
-2. Open **System → Runtimes** and download **NVIDIA DLSS**, **DLSS NR** (DLSS 5 Neural Rendering) and **AMD FidelityFX** (FFX).<br>
-   **Do not download Streamline.** If you already downloaded it, temporarily rename the launcher’s own `streamline` folder to `streamline.disabled`. Leave `mods/GTA6VR/PDPerf/Streamline` unchanged.
-3. In **Settings → Graphics**, set **Upscaler** to **DLSS** and **Frame Generation** to **Off**. Leave the launcher’s frame generation off even if you plan to enable VR frame generation inside GTA6VR.
-4. Extract the `mods` folder from the ZIP directly into your launcher folder (e.g. `VODKA`).
-5. Start the game and press **End** to open the GTA6VR menu. Enable **OpenXR** under **VR**. In VR, press **X + Y** together on the **left controller** to open or close the menu. On **Valve Index**, press **A + B** together on the **left controller**.
+I loaded the same save and stood still in first person for each run. The simulated PICO headset ran at 3212 × 2972 per eye and 72 Hz. All three runs used 65% post-processing scale, a 4K side-by-side preview and PDFS. The test excluded headset streaming and desktop compositing.
+
+CPU usage was higher with VODKA. The number of side-by-side frames produced also varied across launchers, so the exact bottleneck is still unclear.
+
+</details>
+
+I recommend setting your headset to **72 Hz** and aiming for **at least 30 FPS** before frame generation.
+
+1. Install your launcher and select your GTA VI game folder. In LMB, open `larp-launcher.exe` and select **Prepare to Play**.
+   <details>
+   <summary>VODKA only — Runtime downloads and Streamline</summary>
+
+   Open **System → Runtimes** and download **NVIDIA DLSS**, **DLSS NR** (DLSS 5 Neural Rendering) and **AMD FidelityFX** (FFX).
+
+   **Do not download Streamline.** If you already downloaded it, temporarily rename VODKA’s `streamline` folder to `streamline.disabled`. Leave `mods/GTA6VR/PDPerf/Streamline` unchanged.
+
+   </details>
+
+2. In the launcher’s graphics settings, select **DLSS** as the upscaler and turn **Frame Generation** off. Keep it off even if you enable VR frame generation in GTA6VR.
+3. Extract the `mods` folder from the ZIP directly into your launcher folder (next to `larp-launcher.exe` for LMB).
+4. Start the game and press **End** to open the GTA6VR menu. Enable **OpenXR** under **VR**. In VR, press **X + Y** together on the **left controller** to open or close the menu. On **Valve Index**, press **A + B** together on the **left controller**.
 
 ## Playing in VR
 

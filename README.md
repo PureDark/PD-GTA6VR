@@ -20,10 +20,10 @@ I recommend setting your headset to **72 Hz** and aiming for **at least 30 FPS**
 
 1. Install your launcher and select your GTA VI game folder. In LMB, select **Prepare to Play**.
 2. Select **DLSS** in the launcher’s graphics settings.
-3. Extract `mods` and both `.cmd` files directly into your launcher folder.
-4. Run **`Start-GTA6VR-Normal.cmd`** or **`Start-GTA6VR-Native.cmd`**. If Native is unavailable, either script uses the launcher’s default renderer.
+3. Extract `mods` and both `.cmd` files next to your launcher’s executable (e.g. `darner.exe`).
+4. Run **`Start-GTA6VR-Normal.cmd`** or **`Start-GTA6VR-Native.cmd`**. If Native is unavailable, both use the default renderer. They disable launcher frame generation and Streamline for this session.
 
-   Both scripts disable the launcher’s frame generation and Streamline for this session. GTA6VR’s own frame generation stays available.
+   If auto-detection fails, enter the folder containing `game_scarlett_master.exe`. Both scripts remember it.
 
 5. Press **End** and enable **VR → OpenXR**. In VR, toggle the menu with **X + Y** on the left controller (**A + B** on Valve Index).
 

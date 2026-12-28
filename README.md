@@ -32,44 +32,40 @@ I recommend setting your headset to **72 Hz** and aiming for **at least 30 FPS**
 
 ## Playing in VR
 
-| Feature | What you can do |
-| --- | --- |
-| Movement | Look around in first or third person with six degrees of freedom. In first person, walk within your play space, crouch and lean out of cover. When looking down at your holsters, you can turn your head up to 45° to either side before your body follows. |
-| Hands and climbing | Tracked controllers drive your character’s arms and fingers in first person. Pick up and throw objects, grab an NPC with either hand, or climb hand over hand. Brief tracking interruptions no longer break your grip on a wall. |
-| Melee | Punch, slap, shove or sweep with your forearm. Flick the right stick forward to kick, or flick twice for a jump kick. Adjust punch reach, grip strength and throw assistance separately from impact strength. |
-| Weapons | [Draw from either hip or shoulder](#drawing-and-holstering-weapons) with your right hand. Change your loadout with the weapon wheel and steady a long gun with your left hand. |
-| Driving | Grip the steering wheel, steer a motorcycle with the handlebars or use the left stick. Auto drive lets you cruise freely or follow a GPS waypoint. |
-| Flying | The cockpit view follows the aircraft’s pitch and bank. By default, use **B** on the right controller to yaw left and **A** to yaw right. |
-| Immersion | Bring food and drinks to your mouth or use the button prompts. Choose whether to see your glasses and hat in first person. |
-| HUD and menus | Set the size and distance of the floating HUD. Put health, stamina and focus on the back of either hand. Point and click through the English or Simplified Chinese menus. |
-| Trainer | Use the built-in trainer to search for vehicles and weapons, teleport to a waypoint or change the weather and time of day. |
+Use two tracked controllers with **VRIK** or a gamepad with **Head aiming**.
 
-First-person hand interactions use two tracked controllers and **VRIK**. You can adjust haptic feedback for contact, grabs and steering. With **Head aiming** enabled, first person falls back to headset aim when VRIK is off or a controller disconnects. In third person, hold the aim button to aim with your head.
+| Feature | How to play |
+| --- | --- |
+| Movement | Walk, crouch, lean and climb. |
+| Hands | Grab, throw, eat and drink. |
+| Melee | Punch, slap or shove. Flick the **right stick** forward once to kick, twice to jump kick. |
+| Driving | Steer with the wheel, handlebars or **left stick**. Auto drive supports cruising and GPS. |
+| Flying | Right controller · **B** yaw left · **A** yaw right |
+| HUD | Show health, stamina and focus on either wrist. |
+| Trainer | Spawn vehicles, get weapons, teleport or change the weather. |
 
 ### Drawing and holstering weapons
 
-In first person on foot, reach into one of the four zones with your **right hand**. A short vibration tells you a weapon is available. Press **Grip** to draw.
+On foot in first person, reach to a hip or shoulder with your right hand and press **Grip**.
 
-[![Rear and side views of the four draw zones. Each zone is 28 cm across. Shoulder zones are at eye level, 17 cm back and 18 cm to either side. Hip zones follow the handguns.](media/weapon-draw-zones.svg)](media/weapon-draw-zones.svg)
+- **Handguns** — Press **Grip** again at the same hip to holster.
+- **Long guns** — Return the gun to the same shoulder to stow it.
 
-- **Handguns** sit in the two blue zones at your waist. Reach to your **right hip** for the first handgun or across to your **left hip** for the second. To holster it, return to the same hip and press **Grip** again.
-- **Long guns** use the two orange zones just behind your head at eye level. Reach over your **left shoulder** for the weapon wheel’s left slot or your **right shoulder** for the bottom slot. Bring the gun back to the same shoulder to stow it automatically.
+[![Right hip for handgun 1, left hip for handgun 2. Left shoulder for the weapon wheel’s left slot, right shoulder for its bottom slot.](media/weapon-draw-zones.svg)](media/weapon-draw-zones.svg)
 
 ## Graphics and performance
 
-- **Enhanced AFW** is under **VR → Rendering**. Select **Alternate Frame Warping** and set **AFW method** to **Enhanced Combined Warping**. Standard AFW modes are also available. Existing INI settings for Alternate Eye Rendering and DIBR are still supported.
-- **Headset output** lets you adjust per-eye resolution and enable late reprojection to account for head turns.
-- **Upscaling** options include DLSS, FSR 3.1, FSR 4 and XeSS. Foveated upscaling can keep the high-detail region fixed or follow your gaze. DLSS NR has separate foveation controls.
-- **VR frame generation** offers FSR, DLSS, XeSS, ANR and PureDark’s experimental **PD Frame Synthesis (PDFS)**. In stereo VR, PDFS interpolates frames to match your headset’s refresh rate. **Cockpit mesh** is on by default for first-person driving and flying. PDFS also supports 2× frame interpolation for flat-screen play, desktop stereo 3D and Mono VR.
-- **Desktop 3D** supports side-by-side, over-under and LeiaSR output.
-
-Graphics options depend on your GPU and installed runtimes. Gaze tracking requires a compatible headset and runtime.
+- **Enhanced AFW** — **VR → Rendering → AFW method → Enhanced Combined Warping** (default). Standard AFW, AER and DIBR are also supported.
+- **Headset** — Per-eye resolution and late reprojection.
+- **Upscaling** — DLSS, FSR 3.1, FSR 4 and XeSS. Fixed or eye-tracked foveation.
+- **Frame generation** — FSR, DLSS, XeSS, ANR and **PD Frame Synthesis (PDFS)**.
+- **Desktop 3D** — Side-by-side, over-under and LeiaSR.
 
 ## Inside the menu
 
-Press **Ctrl + Alt + Home** to recenter. Under **VR → Bindings**, customize Touch, Touch Plus or Valve Index controls for walking, weapons, driving, the phone and more.
+Press **Ctrl + Alt + Home** to recenter. Remap controls under **VR → Bindings**.
 
-These English screenshots come from the mod’s menu preview. The frame rates and device readings are sample values. Select an image to see it at full size.
+*Menu previews show sample readings. Click to enlarge.*
 
 [![GTA6VR overview with OpenXR, stereo rendering and runtime status](media/menu/overview.png)](media/menu/overview.png)
 

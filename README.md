@@ -20,45 +20,15 @@ These silent clips show single-player gameplay with simulated OpenXR headset and
 
 **[Download the latest GTA6VR ZIP from Releases](https://github.com/PureDark/PD-GTA6VR/releases/latest)**
 
-My first choice is **[VODKA Continued](https://git.gtahub.st/ClemEsBot1/vodka-continued)** with the **Native** renderer, followed by **[LARP More Better (LMB)](https://github.com/larp-more-better/larp-more-better)** and **[Darner](https://git.gtahub.st/TrustNo1/Darner)**.
-
-**VODKA Continued users must start the game with `Start-GTA6VR.cmd` from the GTA6VR ZIP.** The launcher’s **Play** button disables mods in Continued 1.1.2.
-
-The original [VODKA](https://git.gtahub.st/github/git.vodka.build--skuza--vodka) also works, but its game frame rate was **about 16.5% lower than LMB’s** in the test below. LMB and Darner were nearly tied.
-
-<details>
-<summary>GTA6VR v0.1.47 benchmark · LMB, Darner and original VODKA</summary>
-
-This earlier test did not include VODKA Continued.
-
-| Launcher | Game FPS | XR submissions/s | Game CPU usage |
-| --- | ---: | ---: | ---: |
-| LMB 0.9.1 | **41.59** | 71.98 | 39.9% |
-| Darner | 41.30 | 71.97 | 38.8% |
-| Original VODKA | 34.73 | 71.76 | 59.6% |
-
-I loaded the same save and stood still in first person for each run. The simulated PICO headset ran at 3212 × 2972 per eye and 72 Hz. All three runs used 65% post-processing scale, a 4K side-by-side preview and PDFS. The test excluded headset streaming and desktop compositing.
-
-CPU usage was higher with the original VODKA. The number of side-by-side frames produced also varied across launchers, so the exact bottleneck is still unclear.
-
-</details>
+I recommend **[VODKA Continued](https://git.gtahub.st/ClemEsBot1/vodka-continued)** (Native), followed by **[LMB](https://github.com/larp-more-better/larp-more-better)** and **[Darner](https://git.gtahub.st/TrustNo1/Darner)**. The original [VODKA](https://git.gtahub.st/github/git.vodka.build--skuza--vodka) still works.
 
 I recommend setting your headset to **72 Hz** and aiming for **at least 30 FPS** before frame generation.
 
 1. Install your launcher and select your GTA VI game folder. In VODKA Continued, choose **Native** under **Settings → Graphics → Experimental → Renderer**. In LMB, select **Prepare to Play**.
-   <details>
-   <summary>Original VODKA only — Runtime downloads and Streamline</summary>
-
-   Open **System → Runtimes** and download **NVIDIA DLSS**, **DLSS NR** (DLSS 5 Neural Rendering) and **AMD FidelityFX** (FFX).
-
-   **Do not download Streamline.** If you already downloaded it, temporarily rename VODKA’s `streamline` folder to `streamline.disabled`. Leave `mods/GTA6VR/PDPerf/Streamline` unchanged.
-
-   </details>
-
-2. In the launcher’s graphics settings, select **DLSS** as the upscaler and turn **Frame Generation** off. Keep it off even if you enable VR frame generation in GTA6VR.
-3. Extract both the `mods` folder and `Start-GTA6VR.cmd` directly into your launcher folder, next to the launcher executable.
-4. Double-click **`Start-GTA6VR.cmd`** to start the game. This step is **required for VODKA Continued**. The first Native launch may take several minutes to compile shaders.
-5. Press **End** to open the GTA6VR menu and enable **OpenXR** under **VR**. In VR, press **X + Y** together on the **left controller** to open or close the menu. On **Valve Index**, press **A + B** together on the **left controller**.
+2. In the launcher’s graphics settings, select **DLSS** and turn **Frame Generation** off.
+3. Extract `mods` and `Start-GTA6VR.cmd` from the ZIP directly into your launcher folder.
+4. Double-click **`Start-GTA6VR.cmd`** to launch the game. **This is required for VODKA Continued.**
+5. Press **End** and enable **VR → OpenXR**. In VR, toggle the menu with **X + Y** on the left controller (**A + B** on Valve Index).
 
 ## Playing in VR
 
@@ -121,4 +91,6 @@ These English screenshots come from the mod’s menu preview. The frame rates an
 
 ## Credits
 
-[GHST Trainer](https://github.com/ghstace/ghst-trainer)
+- [GHST Trainer](https://github.com/ghstace/ghst-trainer)
+- [Kerosene](https://github.com/ACDevkit/Kerosene)
+- [VI-vr-port](https://git.gtahub.st/dariulone/VI-vr-port)

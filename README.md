@@ -14,14 +14,17 @@ Draw a pistol from either hip, reach over your shoulder for a rifle, or grab the
 
 **[Download the latest GTA6VR ZIP from Releases](https://github.com/PureDark/PD-GTA6VR/releases/latest)**
 
-I recommend **[VODKA Continued](https://git.gtahub.st/ClemEsBot1/vodka-continued)** (Native), followed by **[LMB](https://github.com/larp-more-better/larp-more-better)** and **[Darner](https://git.gtahub.st/TrustNo1/Darner)**. The original [VODKA](https://git.gtahub.st/github/git.vodka.build--skuza--vodka) still works.
+I recommend **[VODKA Continued](https://git.gtahub.st/ClemEsBot1/vodka-continued)** (both **Normal** and **Native** are supported), followed by **[LMB](https://github.com/larp-more-better/larp-more-better)** and **[Darner](https://git.gtahub.st/TrustNo1/Darner)**. The original [VODKA](https://git.gtahub.st/github/git.vodka.build--skuza--vodka) still works.
 
 I recommend setting your headset to **72 Hz** and aiming for **at least 30 FPS** before frame generation.
 
-1. Install your launcher and select your GTA VI game folder. In VODKA Continued, choose **Native** under **Settings → Graphics → Experimental → Renderer**. In LMB, select **Prepare to Play**.
-2. In the launcher’s graphics settings, select **DLSS** and turn **Frame Generation** off.
-3. Extract `mods` and `Start-GTA6VR.cmd` from the ZIP directly into your launcher folder.
-4. Double-click **`Start-GTA6VR.cmd`** to launch the game. **This is required for VODKA Continued.**
+1. Install your launcher and select your GTA VI game folder. In LMB, select **Prepare to Play**.
+2. Select **DLSS** in the launcher’s graphics settings.
+3. Extract `mods` and both `.cmd` files directly into your launcher folder.
+4. Run **`Start-GTA6VR-Normal.cmd`** or **`Start-GTA6VR-Native.cmd`**. If Native is unavailable, either script uses the launcher’s default renderer.
+
+   Both scripts disable the launcher’s frame generation and Streamline for this session. GTA6VR’s own frame generation stays available.
+
 5. Press **End** and enable **VR → OpenXR**. In VR, toggle the menu with **X + Y** on the left controller (**A + B** on Valve Index).
 
 ## Playing in VR

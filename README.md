@@ -10,12 +10,6 @@ Draw a pistol from either hip, reach over your shoulder for a rifle, or grab the
 
 [![A punch sends an NPC flying, another launches a car, and one hand lifts an NPC off the ground](media/melee-highlights.webp)](media/melee-tests.mp4)
 
-**[Watch the melee tests · 50 seconds · 1080p MP4](media/melee-tests.mp4)**
-
-The two punches in the preview use **100× impact**. The one-handed lift uses a separate grip strength setting. In the full video, watch a palm strike, a forearm sweep and a three-punch combo at **1×**, then compare hits on the same car model at 10× and 100×.
-
-These silent clips show single-player gameplay with simulated OpenXR headset and controller input. The game handles collisions, damage and ragdoll reactions.
-
 ## Installation
 
 **[Download the latest GTA6VR ZIP from Releases](https://github.com/PureDark/PD-GTA6VR/releases/latest)**

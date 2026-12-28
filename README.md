@@ -14,14 +14,16 @@ Draw a pistol from either hip, reach over your shoulder for a rifle, or grab the
 
 **[Download the latest GTA6VR ZIP from Releases](https://github.com/PureDark/PD-GTA6VR/releases/latest)**
 
-I recommend **[LMB](https://github.com/larp-more-better/larp-more-better)** first, followed by **[Darner](https://git.gtahub.st/TrustNo1/Darner)**. The original [VODKA](https://git.gtahub.st/github/git.vodka.build--skuza--vodka) still works.
+I recommend **[LMB](https://github.com/larp-more-better/larp-more-better)** first, followed by **[Darner](https://git.gtahub.st/TrustNo1/Darner)**. **v0.1.64** fixes a crash when opening the in-game phone with Darner.
+
+**[VODKA Continued](https://git.gtahub.st/ClemEsBot1/vodka-continued)** is supported in **Normal** mode. **Native** mode is only partially supported. The original [VODKA](https://git.gtahub.st/github/git.vodka.build--skuza--vodka) still works.
 
 I recommend setting your headset to **72 Hz** and aiming for **at least 30 FPS** before frame generation.
 
 1. Install your launcher and select your GTA VI game folder. In LMB, select **Prepare to Play**.
-2. Select **DLSS** in the launcher’s graphics settings.
+2. Use **DLSS** if available, or **FSR** otherwise.
 3. Extract `mods` and both `.cmd` files next to your launcher’s executable (e.g. `darner.exe`).
-4. Run **`Start-GTA6VR-Normal.cmd`** or **`Start-GTA6VR-Native.cmd`**. If Native is unavailable, both use the default renderer. They disable launcher frame generation and Streamline for this session.
+4. Run **`Start-GTA6VR-Normal.cmd`**. It disables the launcher’s frame generation and Streamline for this session.
 
    If auto-detection fails, enter the folder containing `game_scarlett_master.exe`. Both scripts remember it.
 

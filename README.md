@@ -14,7 +14,7 @@ Draw a pistol from either hip, reach over your shoulder for a rifle, or grab the
 
 **[Download the latest GTA6VR ZIP from Releases](https://github.com/PureDark/PD-GTA6VR/releases/latest)**
 
-I recommend **[VODKA Continued](https://git.gtahub.st/ClemEsBot1/vodka-continued)** (both **Normal** and **Native** are supported), followed by **[LMB](https://github.com/larp-more-better/larp-more-better)** and **[Darner](https://git.gtahub.st/TrustNo1/Darner)**. The original [VODKA](https://git.gtahub.st/github/git.vodka.build--skuza--vodka) still works.
+I recommend **[LMB](https://github.com/larp-more-better/larp-more-better)** first, followed by **[Darner](https://git.gtahub.st/TrustNo1/Darner)**. The original [VODKA](https://git.gtahub.st/github/git.vodka.build--skuza--vodka) still works.
 
 I recommend setting your headset to **72 Hz** and aiming for **at least 30 FPS** before frame generation.
 

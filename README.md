@@ -57,9 +57,14 @@ On foot in first person, reach to a hip or shoulder with your right hand and pre
 
 ## Inside the menu
 
-Press **Ctrl + Alt + Home** to recenter. Remap controls under **VR → Bindings**.
+| Default shortcut | Touch / Touch Plus | Valve Index | Keyboard |
+| --- | --- | --- | --- |
+| Recenter (tap) | **Left X + right stick click** | **Left A + right stick click** | **Ctrl + Alt + Home** |
+| Toggle menu | **Left X + Y** | **Left A + B** | **End** |
 
-*Menu previews show sample readings. Click to enlarge.*
+Remap controls under **VR → Bindings**.
+
+*v0.1.58 menu previews with sample readings. Click to enlarge.*
 
 [![GTA6VR overview with OpenXR, stereo rendering and runtime status](media/menu/overview.png)](media/menu/overview.png)
 
@@ -67,17 +72,21 @@ Press **Ctrl + Alt + Home** to recenter. Remap controls under **VR → Bindings*
 | --- | --- |
 | [![OpenXR tracking, VRIK and head aiming](media/menu/tracking.png)](media/menu/tracking.png) | [![Per-eye resolution and desktop mirror settings](media/menu/display.png)](media/menu/display.png) |
 
-| Touch Plus · On foot | Valve Index · Armed |
+| Touch Plus · On foot | Valve Index · On foot |
 | --- | --- |
-| [![Quest 3 Touch Plus controls on foot](media/menu/touch.png)](media/menu/touch.png) | [![Valve Index controls with a weapon drawn](media/menu/index.png)](media/menu/index.png) |
+| [![Quest 3 Touch Plus controls on foot](media/menu/touch.png)](media/menu/touch.png) | [![Valve Index controls on foot](media/menu/index.png)](media/menu/index.png) |
 
-| Melee and throwing | Trainer shortcuts |
+| Melee and throwing | Immersion |
 | --- | --- |
-| [![Punch speed, reach, grip strength and throw assist](media/menu/melee.png)](media/menu/melee.png) | [![GHST Trainer quick actions and toggles](media/menu/trainer.png)](media/menu/trainer.png) |
+| [![Punch speed, reach, grip strength and throw assist](media/menu/melee.png)](media/menu/melee.png) | [![Glasses, hats and motion controls for eating and drinking](media/menu/immersion.png)](media/menu/immersion.png) |
+
+| Trainer · Quick actions | Trainer · Vehicles |
+| --- | --- |
+| [![Trainer shortcuts and quick toggles](media/menu/trainer.png)](media/menu/trainer.png) | [![Search, favorite and spawn vehicles](media/menu/vehicles.png)](media/menu/vehicles.png) |
 
 | Foveated upscaling | PD Frame Synthesis |
 | --- | --- |
-| [![Upscaling quality and eye-tracked focus area](media/menu/upscaling.png)](media/menu/upscaling.png) | [![PDFS modes and controller prediction](media/menu/pdfs.png)](media/menu/pdfs.png) |
+| [![Upscaling quality and eye-tracked focus area](media/menu/upscaling.png)](media/menu/upscaling.png) | [![PDFS frame generation and controller prediction](media/menu/pdfs.png)](media/menu/pdfs.png) |
 
 ## Credits
 

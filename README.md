@@ -20,28 +20,34 @@ These silent clips show single-player gameplay with simulated OpenXR headset and
 
 **[Download the latest GTA6VR ZIP from Releases](https://github.com/PureDark/PD-GTA6VR/releases/latest)**
 
-You can use any GTA VI launcher. My first choice is **[LARP More Better (LMB)](https://github.com/larp-more-better/larp-more-better)**, followed by **[Darner](https://git.gtahub.st/TrustNo1/Darner)**. They delivered nearly identical game frame rates in a simulated VR test. [VODKA](https://git.gtahub.st/github/git.vodka.build--skuza--vodka) also works, but its game frame rate was **about 16.5% lower than LMB’s** under the same conditions.
+My first choice is **[VODKA Continued](https://git.gtahub.st/ClemEsBot1/vodka-continued)** with the **Native** renderer, followed by **[LARP More Better (LMB)](https://github.com/larp-more-better/larp-more-better)** and **[Darner](https://git.gtahub.st/TrustNo1/Darner)**.
+
+**VODKA Continued users must start the game with `Start-GTA6VR.cmd` from the GTA6VR ZIP.** The launcher’s **Play** button disables mods in Continued 1.1.2.
+
+The original [VODKA](https://git.gtahub.st/github/git.vodka.build--skuza--vodka) also works, but its game frame rate was **about 16.5% lower than LMB’s** in the test below. LMB and Darner were nearly tied.
 
 <details>
-<summary>Compare launcher performance in GTA6VR v0.1.47</summary>
+<summary>GTA6VR v0.1.47 benchmark · LMB, Darner and original VODKA</summary>
+
+This earlier test did not include VODKA Continued.
 
 | Launcher | Game FPS | XR submissions/s | Game CPU usage |
 | --- | ---: | ---: | ---: |
 | LMB 0.9.1 | **41.59** | 71.98 | 39.9% |
 | Darner | 41.30 | 71.97 | 38.8% |
-| VODKA | 34.73 | 71.76 | 59.6% |
+| Original VODKA | 34.73 | 71.76 | 59.6% |
 
 I loaded the same save and stood still in first person for each run. The simulated PICO headset ran at 3212 × 2972 per eye and 72 Hz. All three runs used 65% post-processing scale, a 4K side-by-side preview and PDFS. The test excluded headset streaming and desktop compositing.
 
-CPU usage was higher with VODKA. The number of side-by-side frames produced also varied across launchers, so the exact bottleneck is still unclear.
+CPU usage was higher with the original VODKA. The number of side-by-side frames produced also varied across launchers, so the exact bottleneck is still unclear.
 
 </details>
 
 I recommend setting your headset to **72 Hz** and aiming for **at least 30 FPS** before frame generation.
 
-1. Install your launcher and select your GTA VI game folder. In LMB, open `larp-launcher.exe` and select **Prepare to Play**.
+1. Install your launcher and select your GTA VI game folder. In VODKA Continued, choose **Native** under **Settings → Graphics → Experimental → Renderer**. In LMB, select **Prepare to Play**.
    <details>
-   <summary>VODKA only — Runtime downloads and Streamline</summary>
+   <summary>Original VODKA only — Runtime downloads and Streamline</summary>
 
    Open **System → Runtimes** and download **NVIDIA DLSS**, **DLSS NR** (DLSS 5 Neural Rendering) and **AMD FidelityFX** (FFX).
 
@@ -50,8 +56,9 @@ I recommend setting your headset to **72 Hz** and aiming for **at least 30 FPS**
    </details>
 
 2. In the launcher’s graphics settings, select **DLSS** as the upscaler and turn **Frame Generation** off. Keep it off even if you enable VR frame generation in GTA6VR.
-3. Extract the `mods` folder from the ZIP directly into your launcher folder (next to `larp-launcher.exe` for LMB).
-4. Start the game and press **End** to open the GTA6VR menu. Enable **OpenXR** under **VR**. In VR, press **X + Y** together on the **left controller** to open or close the menu. On **Valve Index**, press **A + B** together on the **left controller**.
+3. Extract both the `mods` folder and `Start-GTA6VR.cmd` directly into your launcher folder, next to the launcher executable.
+4. Double-click **`Start-GTA6VR.cmd`** to start the game. This step is **required for VODKA Continued**. The first Native launch may take several minutes to compile shaders.
+5. Press **End** to open the GTA6VR menu and enable **OpenXR** under **VR**. In VR, press **X + Y** together on the **left controller** to open or close the menu. On **Valve Index**, press **A + B** together on the **left controller**.
 
 ## Playing in VR
 
@@ -61,9 +68,11 @@ I recommend setting your headset to **72 Hz** and aiming for **at least 30 FPS**
 | Hands and climbing | Tracked controllers drive your character’s arms and fingers in first person. Pick up and throw objects, grab an NPC with either hand, or climb hand over hand. Brief tracking interruptions no longer break your grip on a wall. |
 | Melee | Punch, slap, shove or sweep with your forearm. Flick the right stick forward to kick, or flick twice for a jump kick. Adjust punch reach, grip strength and throw assistance separately from impact strength. |
 | Weapons | [Draw from either hip or shoulder](#drawing-and-holstering-weapons) with your right hand. Change your loadout with the weapon wheel and steady a long gun with your left hand. |
-| Driving | Grip the steering wheel or use the left stick. Adjust seat height, smooth out bumps or switch to third person automatically while driving. |
+| Driving | Grip the steering wheel, steer a motorcycle with the handlebars or use the left stick. Auto drive lets you cruise freely or follow a GPS waypoint. |
+| Flying | The cockpit view follows the aircraft’s pitch and bank. By default, use **B** on the right controller to yaw left and **A** to yaw right. |
+| Immersion | Bring food and drinks to your mouth or use the button prompts. Choose whether to see your glasses and hat in first person. |
 | HUD and menus | Set the size and distance of the floating HUD. Put health, stamina and focus on the back of either hand. Point and click through the English or Simplified Chinese menus. |
-| Trainer | Use the built-in GHST Trainer to spawn vehicles, browse weapons, teleport to a waypoint or change the weather and time of day. |
+| Trainer | Use the built-in trainer to search for vehicles and weapons, teleport to a waypoint or change the weather and time of day. |
 
 First-person hand interactions use two tracked controllers and **VRIK**. You can adjust haptic feedback for contact, grabs and steering. With **Head aiming** enabled, first person falls back to headset aim when VRIK is off or a controller disconnects. In third person, hold the aim button to aim with your head.
 
@@ -78,10 +87,10 @@ In first person on foot, reach into one of the four zones with your **right hand
 
 ## Graphics and performance
 
-- **Enhanced AFW** is under **VR → Rendering**. Select **Alternate Frame Warping** and set **AFW method** to **Enhanced Combined Warping**. Standard AFW modes, Alternate Eye Rendering and DIBR are also available.
+- **Enhanced AFW** is under **VR → Rendering**. Select **Alternate Frame Warping** and set **AFW method** to **Enhanced Combined Warping**. Standard AFW modes are also available. Existing INI settings for Alternate Eye Rendering and DIBR are still supported.
 - **Headset output** lets you adjust per-eye resolution and enable late reprojection to account for head turns.
 - **Upscaling** options include DLSS, FSR 3.1, FSR 4 and XeSS. Foveated upscaling can keep the high-detail region fixed or follow your gaze. DLSS NR has separate foveation controls.
-- **VR frame generation** offers FSR, DLSS, XeSS, ANR and PureDark’s experimental **PD Frame Synthesis (PDFS)**. In stereo VR, PDFS Hybrid mode interpolates between rendered frames and briefly extrapolates when a frame arrives late. You can also select interpolation or extrapolation alone. PDFS also supports 2× frame interpolation for flat-screen play, desktop stereo 3D and Mono VR.
+- **VR frame generation** offers FSR, DLSS, XeSS, ANR and PureDark’s experimental **PD Frame Synthesis (PDFS)**. In stereo VR, PDFS interpolates frames to match your headset’s refresh rate. **Cockpit mesh** is on by default for first-person driving and flying. PDFS also supports 2× frame interpolation for flat-screen play, desktop stereo 3D and Mono VR.
 - **Desktop 3D** supports side-by-side, over-under and LeiaSR output.
 
 Graphics options depend on your GPU and installed runtimes. Gaze tracking requires a compatible headset and runtime.

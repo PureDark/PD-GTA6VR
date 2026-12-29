@@ -60,6 +60,21 @@ On foot in first person, reach to a hip or shoulder with your right hand and pre
 - **Frame generation** — FSR, DLSS, XeSS, ANR and **PD Frame Synthesis (PDFS)**.
 - **Desktop 3D** — Side-by-side, over-under and LeiaSR.
 
+### Settings for 16 GB cards
+
+If you are below 30 FPS before frame generation, or graphics memory runs full, try these in order:
+
+| Change | FPS before frame generation | Graphics memory |
+| --- | --- | --- |
+| Defaults, headset at 120 Hz | 27 | 11.7 GB |
+| Headset at **72 Hz** | 31 | 11.7 GB |
+| Also **Series S** profile, **draw distance scale** 70%, **crowd** and **traffic density** 75% | 36 | 10.7 GB |
+| Also upscaling quality **Performance** | 43 | 9.3 GB |
+
+The Series S profile is in the VODKA Continued launcher. Draw distance, crowds and traffic are in its **F10** menu.
+
+*v0.1.64 with VODKA Continued 1.1.3 on an RTX 5070 Ti and Core Ultra 7 265F, 2496 × 2688 per eye. Average of four directions at one place in town, measured with a simulated headset. A real one also needs the graphics card for streaming, so expect less.*
+
 ## Inside the menu
 
 | Default shortcut | Touch / Touch Plus | Valve Index | Keyboard |

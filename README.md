@@ -35,6 +35,14 @@ Draw a pistol from either hip, reach over your shoulder for a rifle, or grab the
 
 For best results, set your headset to **72 Hz** and aim for **at least 30 FPS** before frame generation.
 
+### Import story saves into CNF (optional)
+
+1. In game, press **F11** and select **System → Import saves**.
+2. Choose your previous launcher's save folder. For Darner and LMB, look for `data\7952987A\saves` in the launcher folder. Extract ZIP backups first.
+3. Select the saves you want, click **Import**, then load one from the game's menu. CNF uses empty slots and keeps your existing saves.
+
+To open CNF's save folder, press **Win + R**, paste `%LOCALAPPDATA%\cnf\GameSave` and press **Enter**.
+
 ## Playing in VR
 
 Use two tracked controllers with **VRIK** or a gamepad with **Head aiming**.

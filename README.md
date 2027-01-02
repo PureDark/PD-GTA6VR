@@ -14,20 +14,24 @@ Draw a pistol from either hip, reach over your shoulder for a rifle, or grab the
 
 **[Download the latest GTA6VR ZIP from Releases](https://github.com/PureDark/PD-GTA6VR/releases/latest)**
 
-I recommend **[LMB](https://github.com/larp-more-better/larp-more-better)** first, followed by **[Darner](https://git.gtahub.st/TrustNo1/Darner)**. **v0.1.64** fixes a crash when opening the in-game phone with Darner.
+**GTA6VR requires Native rendering.** Legacy rendering is no longer supported.
 
-**[VODKA Continued](https://git.gtahub.st/ClemEsBot1/vodka-continued)** is supported in **Normal** mode. **Native** mode is only partially supported. The original [VODKA](https://git.gtahub.st/github/git.vodka.build--skuza--vodka) still works.
+| Launcher | Tested version | Recommendation |
+| --- | --- | --- |
+| **[CNF 2.0](https://git.gtahub.st/recklessfish/CNF-Larp/releases/tag/v2027.01.01.10.14)** | **v2027.01.01.10.14** | **First choice.** Highest FPS in our tests. Use this exact build. |
+| [Darner](https://git.gtahub.st/TrustNo1/Darner) | **v2026.12.30.01** | **Second choice.** We tested Darner the most, and it delivered the most consistent image quality. |
+| [LMB](https://github.com/larp-more-better/larp-more-better) | **v0.9.1** | Third choice. |
 
-I recommend setting your headset to **72 Hz** and aiming for **at least 30 FPS** before frame generation.
+### CNF 2.0 setup
 
-1. Install your launcher and select your GTA VI game folder. In LMB, select **Prepare to Play**.
-2. Use **DLSS** if available, or **FSR** otherwise.
-3. Extract `mods` and both `.cmd` files next to your launcher’s executable (e.g. `darner.exe`).
-4. Run **`Start-GTA6VR-Normal.cmd`**. It disables the launcher’s frame generation and Streamline for this session.
+1. Run CNF’s **`configure.cmd`** once and select `game_scarlett_master.exe` in your GTA VI folder.
+2. Extract the GTA6VR ZIP into the **CNF root folder**. `mods` and `Start-GTA6VR-Native.cmd` should sit alongside `bin`.
+3. Launch the game with **`Start-GTA6VR-Native.cmd`**.
+4. If VR is off, press **End** and enable **VR → OpenXR**. In VR, press **X + Y** on the left controller (**A + B** on Valve Index) to open the menu.
 
-   If auto-detection fails, enter the folder containing `game_scarlett_master.exe`. Both scripts remember it.
+**Updates** — The launcher checks GitHub at startup. When prompted, press **Y** to update or **Enter** to keep playing your installed version.
 
-5. Press **End** and enable **VR → OpenXR**. In VR, toggle the menu with **X + Y** on the left controller (**A + B** on Valve Index).
+For best results, set your headset to **72 Hz** and aim for **at least 30 FPS** before frame generation.
 
 ## Playing in VR
 
@@ -54,7 +58,8 @@ On foot in first person, reach to a hip or shoulder with your right hand and pre
 
 ## Graphics and performance
 
-- **Enhanced AFW** — **VR → Rendering → AFW method → Enhanced Combined Warping** (default). Standard AFW, AER and DIBR are also supported.
+- **Rendering** — Enhanced AFW is the default. You can also select Native Stereo in VR.
+- **Theater mode** — Play in stereo on a floating screen and switch back to immersive VR at any time.
 - **Headset** — Per-eye resolution and late reprojection.
 - **Upscaling** — DLSS, FSR 3.1, FSR 4 and XeSS. Fixed or eye-tracked foveation.
 - **Frame generation** — FSR, DLSS, XeSS, ANR and **PD Frame Synthesis (PDFS)**.
@@ -65,6 +70,7 @@ On foot in first person, reach to a hip or shoulder with your right hand and pre
 | Default shortcut | Touch / Touch Plus | Valve Index | Keyboard |
 | --- | --- | --- | --- |
 | Recenter (tap) | **Left X + right stick click** | **Left A + right stick click** | **Ctrl + Alt + Home** |
+| Switch first/third person (hold 0.7 s) | **Left X + right stick click** | **Left A + right stick click** | — |
 | Toggle menu | **Left X + Y** | **Left A + B** | **End** |
 
 Remap controls under **VR → Bindings**.

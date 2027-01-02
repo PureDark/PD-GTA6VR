@@ -1,5 +1,7 @@
 # GTA6VR by PureDark
 
+**English** · [简体中文](README.zh-CN.md)
+
 GTA6VR brings *Grand Theft Auto VI* single-player to OpenXR headsets. Its default rendering mode, **Enhanced AFW (Alternate Frame Warping)**, can deliver **nearly flawless stereoscopic 3D**.
 
 Draw a pistol from either hip, reach over your shoulder for a rifle, or grab the wheel and steer. You can also play with a gamepad and aim with your headset.
@@ -45,7 +47,7 @@ Use two tracked controllers with **VRIK** or a gamepad with **Head aiming**.
 | Driving | Steer with the wheel, handlebars or **left stick**. Auto drive supports cruising and GPS. |
 | Flying | Right controller · **B** yaw left · **A** yaw right |
 | HUD | Show health, stamina and focus on either wrist. |
-| Trainer | Spawn vehicles, get weapons, teleport or change the weather. |
+| Trainer | Replay story missions, spawn vehicles, get weapons, teleport or change the weather. |
 
 ### Drawing and holstering weapons
 
@@ -75,7 +77,7 @@ On foot in first person, reach to a hip or shoulder with your right hand and pre
 
 Remap controls under **VR → Bindings**.
 
-*v0.1.58 menu previews with sample readings. Click to enlarge.*
+*Menu previews use sample data. Click to enlarge.*
 
 [![GTA6VR overview with OpenXR, stereo rendering and runtime status](media/menu/overview.png)](media/menu/overview.png)
 
@@ -87,9 +89,9 @@ Remap controls under **VR → Bindings**.
 | --- | --- |
 | [![Quest 3 Touch Plus controls on foot](media/menu/touch.png)](media/menu/touch.png) | [![Valve Index controls on foot](media/menu/index.png)](media/menu/index.png) |
 
-| Melee and throwing | Immersion |
+| Melee and throwing | Trainer · Story missions |
 | --- | --- |
-| [![Punch speed, reach, grip strength and throw assist](media/menu/melee.png)](media/menu/melee.png) | [![Glasses, hats and motion controls for eating and drinking](media/menu/immersion.png)](media/menu/immersion.png) |
+| [![Punch speed, reach, grip strength and throw assist](media/menu/melee.png)](media/menu/melee.png) | [![Chapter 1 mission list with Prologue selected for replay](media/menu/missions.png)](media/menu/missions.png) |
 
 | Trainer · Quick actions | Trainer · Vehicles |
 | --- | --- |
@@ -97,7 +99,7 @@ Remap controls under **VR → Bindings**.
 
 | Foveated upscaling | PD Frame Synthesis |
 | --- | --- |
-| [![Upscaling quality and eye-tracked focus area](media/menu/upscaling.png)](media/menu/upscaling.png) | [![PDFS frame generation and controller prediction](media/menu/pdfs.png)](media/menu/pdfs.png) |
+| [![Upscaling quality and eye-tracked focus area](media/menu/upscaling.png)](media/menu/upscaling.png) | [![PDFS frame generation and target frame rate](media/menu/pdfs.png)](media/menu/pdfs.png) |
 
 ## Credits
 

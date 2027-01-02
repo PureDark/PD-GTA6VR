@@ -35,13 +35,13 @@ Draw a pistol from either hip, reach over your shoulder for a rifle, or grab the
 
 For best results, set your headset to **72 Hz** and aim for **at least 30 FPS** before frame generation.
 
-### Import story saves into CNF (optional)
+### Transfer saves to CNF (optional)
 
-1. In game, press **F11** and select **System → Import saves**.
-2. Choose your previous launcher's save folder. For Darner and LMB, look for `data\7952987A\saves` in the launcher folder. Extract ZIP backups first.
-3. Select the saves you want, click **Import**, then load one from the game's menu. CNF uses empty slots and keeps your existing saves.
+1. Start the game with CNF once, enter the game, then exit normally.
+2. Download [**Transfer-Saves-to-CNF.cmd**](https://github.com/PureDark/PD-GTA6VR/releases/download/v0.2.84/Transfer-Saves-to-CNF.cmd) to the **CNF root folder**, alongside `bin`.
+3. Double-click the script, paste the path to your previous launcher's **`saves`** folder (e.g. `D:\Darner\data\7952987A\saves`) and press **Enter**. Review the changes, then press **Y** and **Enter** to confirm.
 
-To open CNF's save folder, press **Win + R**, paste `%LOCALAPPDATA%\cnf\GameSave` and press **Enter**.
+The script backs up `%LOCALAPPDATA%\cnf\GameSave` before updating matching slots. To import individual story saves into **empty slots** instead, use **F11 → System → Import saves** in game.
 
 ## Playing in VR
 

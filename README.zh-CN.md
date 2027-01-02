@@ -35,13 +35,13 @@ GTA6VR 让你用 OpenXR 头显体验《侠盗猎车手 VI》的单人模式。�
 
 建议把头显刷新率设为 **72 Hz**，并将补帧前的基础帧率保持在 **30 FPS 以上**。
 
-### 将剧情存档导入 CNF（可选）
+### 将存档转移到 CNF（可选）
 
-1. 进入游戏后按 **F11**，选择 **System → Import saves**。
-2. 选择原启动器的存档文件夹。Darner 和 LMB 通常在启动器目录下的 `data\7952987A\saves`。如果是 ZIP 备份，先解压。
-3. 勾选要导入的存档，点击 **Import**，再从游戏菜单读档。CNF 会使用空存档位，保留已有存档。
+1. 先用 CNF 进入一次游戏，然后正常退出。
+2. 将 [**Transfer-Saves-to-CNF.cmd**](https://github.com/PureDark/PD-GTA6VR/releases/download/v0.2.84/Transfer-Saves-to-CNF.cmd) 下载到 **CNF 根目录**，与 `bin` 同级。
+3. 双击脚本，粘贴原启动器的 **`saves`** 文件夹路径（例如 `D:\Darner\data\7952987A\saves`），按 **Enter**。核对导入内容后，输入 **Y** 并按 **Enter** 确认。
 
-要打开 CNF 存档目录，按 **Win + R**，粘贴 `%LOCALAPPDATA%\cnf\GameSave`，再按 **Enter**。
+脚本会先备份 `%LOCALAPPDATA%\cnf\GameSave`，再更新对应存档位。若只想把个别剧情存档导入**空存档位**，可在游戏内按 **F11 → System → Import saves**。
 
 ## VR 玩法
 
